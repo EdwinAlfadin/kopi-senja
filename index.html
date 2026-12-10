@@ -16,6 +16,14 @@
     />
     <meta name="author" content="kopi senja" />
 
+    <!-- Menghubungkan Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
     <!-- Menghubungkan File CSS Eksternal -->
     <link rel="stylesheet" href="./css/style.css" />
   </head>
@@ -23,10 +31,10 @@
     <!-- Bagian Kepala & Navigasi -->
     <header>
       <!-- Navigation Bar -->
-      <nav aria-label="Main navigation">
+      <nav class="navbar" aria-label="Main navigation">
         <a href="#home" class="navbar-logo"> Kopi Senja </a>
 
-        <ul class="navbar-menu">
+        <ul class="navbar-menu" id="navbar-menu">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#menu">Menu</a></li>
@@ -34,15 +42,44 @@
         </ul>
 
         <a href="#contact" class="navbar-cta"> Order Now </a>
+
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navbar-menu"
+          type="button"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
       </nav>
     </header>
 
     <main>
-      <section id="home">
+      <section id="home" class="hero">
         <!-- Hero Section -->
-        <h1>A Perfect Coffee for Your Perfect Day.</h1>
-        <p>Segelas kopi untuk menenangkan hidupmu selamanya.</p>
-        <a href="#menu" class="hero-button">Explore Our Menu</a>
+        <div class="hero-content">
+          <h1 class="hero-title">A Perfect Coffee for Your Perfect Day.</h1>
+          <p class="hero-description">
+            Discover the perfect blend of rich flavors and premium coffee beans.
+            Every cup is crafted to make your day better.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#menu" class="btn-primary">Explore Our Menu</a>
+            <a href="#contact" class="btn-secondary">Order Now</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="./images/hero-coffee.jpg"
+            alt="A cup of freshly brewed premium coffee"
+          />
+        </div>
       </section>
 
       <section id="about">

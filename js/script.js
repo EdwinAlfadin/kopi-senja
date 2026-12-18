@@ -2,31 +2,41 @@ const hamburger = document.getElementById("hamburger");
 const navbarMenu = document.getElementById("navbar-menu");
 
 if (hamburger && navbarMenu) {
-  // Fungsi tunggal agar status menu, aria-expanded, dan aria-label selalu sinkron
+  // Fungsi untuk mengatur status menu
   const setMenuState = (isOpen) => {
     navbarMenu.classList.toggle("active", isOpen);
+
     hamburger.setAttribute("aria-expanded", String(isOpen));
+
     hamburger.setAttribute(
       "aria-label",
       isOpen ? "Tutup menu navigasi" : "Buka menu navigasi",
     );
   };
 
-  // 1. Toggle saat tombol hamburger diklik
+  // Inisialisasi kondisi awal menu
+  setMenuState(false);
+
+  // 1. Toggle hamburger menu
   hamburger.addEventListener("click", (event) => {
     event.stopPropagation();
+
     const isCurrentlyOpen = navbarMenu.classList.contains("active");
+
     setMenuState(!isCurrentlyOpen);
   });
 
-  // 2. Tutup menu saat salah satu link navigasi diklik
+  // 2. Tutup menu setelah link diklik
   navbarMenu.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => setMenuState(false));
+    link.addEventListener("click", () => {
+      setMenuState(false);
+    });
   });
 
-  // 3. Tutup menu saat pengguna klik di luar area menu & tombol hamburger
+  // 3. Tutup menu ketika klik di luar menu
   document.addEventListener("click", (event) => {
     const isClickInsideMenu = navbarMenu.contains(event.target);
+
     const isClickOnHamburger = hamburger.contains(event.target);
 
     if (
@@ -38,19 +48,20 @@ if (hamburger && navbarMenu) {
     }
   });
 
-  // 4. Tutup menu saat tombol Escape ditekan & kembalikan fokus ke tombol hamburger
+  // 4. Tutup menu dengan tombol Escape
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && navbarMenu.classList.contains("active")) {
       setMenuState(false);
-      hamburger.focus(); // Mengembalikan fokus keyboard ke tombol agar urutan Tab tidak hilang
+      hamburger.focus();
+    }
+  });
+
+  // 5. Reset menu ketika berpindah ke desktop
+  const desktopMediaQuery = window.matchMedia("(min-width: 769px)");
+
+  desktopMediaQuery.addEventListener("change", (event) => {
+    if (event.matches) {
+      setMenuState(false);
     }
   });
 }
-
-const desktopMediaQuery = window.matchMedia("(min-width: 769px)");
-
-desktopMediaQuery.addEventListener("change", (event) => {
-  if (event.matches) {
-    setMenuState(false);
-  }
-});

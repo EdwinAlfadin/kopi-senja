@@ -6,9 +6,7 @@ This project is built using semantic HTML5, modern CSS3, and vanilla JavaScript,
 
 ## Live Demo
 
-[View Kopi Senja Website](#)
-
-> Replace the link above with your deployed website URL.
+[View Kopi Senja Website](https://edwinalfadin.github.io/kopi-senja/)
 
 ## Preview
 

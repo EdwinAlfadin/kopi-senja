@@ -65,3 +65,73 @@ if (hamburger && navbarMenu) {
     }
   });
 }
+
+
+// ===================================
+// CONTACT FORM - WHATSAPP INTEGRATION
+// ===================================
+
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", function (event) {
+    // Mencegah form melakukan reload halaman
+    event.preventDefault();
+
+    // Mengambil nilai input
+    const name = document
+      .getElementById("contact-name")
+      .value.trim();
+
+    const email = document
+      .getElementById("contact-email")
+      .value.trim();
+
+    const message = document
+      .getElementById("contact-message")
+      .value.trim();
+
+    // Validasi input
+    if (!name || !email || !message) {
+      alert("Please complete all fields.");
+      return;
+    }
+
+    // Nomor WhatsApp tujuan (format internasional tanpa +)
+    const phoneNumber = "62895401090920";
+
+    // Membuat format pesan
+    const whatsappMessage = `
+Hello Kopi Senja!
+
+My name is: ${name}
+My email: ${email}
+
+Message:
+${message}
+
+Thank you!
+    `;
+
+    // Mengubah pesan menjadi URL-friendly
+    const encodedMessage = encodeURIComponent(whatsappMessage);
+
+    // Membuat URL WhatsApp
+    const whatsappURL =
+      `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+
+    // Membuka WhatsApp di tab baru
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+  });
+}
+
+
+// ===================================
+// DYNAMIC COPYRIGHT YEAR
+// ===================================
+
+const currentYear = document.getElementById("current-year");
+
+if (currentYear) {
+  currentYear.textContent = new Date().getFullYear();
+}

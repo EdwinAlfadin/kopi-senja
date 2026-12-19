@@ -1,50 +1,117 @@
-# Kopi Senja — Landing Page Kafe & Kedai Kopi
+# Kopi Senja — Premium Coffee Landing Page
 
-Landing page responsif untuk **Kopi Senja**, sebuah kedai kopi yang menyajikan biji kopi pilihan dalam suasana hangat dan nyaman. Proyek ini dibangun menggunakan HTML semantik, CSS modern (CSS Grid, Flexbox, & CSS Variables), serta JavaScript murni (_Vanilla JS_) dengan perhatian pada aksesibilitas dan tampilan lintas perangkat.
+A responsive and modern landing page for **Kopi Senja**, a premium coffee shop that brings people together through exceptional coffee, a cozy atmosphere, and memorable moments.
 
-## Fitur Utama
+This project is built using semantic HTML5, modern CSS3, and vanilla JavaScript, with a focus on responsive design, accessibility, user experience, and website performance.
 
-- **Navigasi Responsif & Aksesibel:** Navbar _sticky_ untuk tampilan desktop yang otomatis beradaptasi menjadi menu _hamburger_ pada layar mobile (`≤ 768px`).
-- **Interaksi Menu Lengkap:** Mendukung pembukaan/penutupan menu via klik tombol, penutupan otomatis saat tautan diklik, saat pengguna mengeklik area di luar menu, maupun saat menekan tombol `Escape` pada keyboard.
-- **Hero Section Asymmetric Grid:** Tata letak dua kolom asimetris (`1.15fr 0.85fr`) pada layar besar yang menumpuk secara responsif menjadi satu kolom dengan gambar di atas pada perangkat mobile.
-- **Desain Konsisten dengan CSS Variables:** Pengelolaan palet warna dan tipografi terpusat di `:root` menggunakan fungsi `clamp()` untuk skala font dan jarak antarbagian yang fleksibel.
-- **Bagian Informasi Lengkap:** Mencakup bagian _Hero_, _About Us_, _Our Menu_ (CSS Grid otomatis), _Why Choose Us_, _Testimonials_, dan _Contact_ (tautan WhatsApp & Instagram).
+## Live Demo
 
-## Teknologi yang Digunakan
+[View Kopi Senja Website](#)
 
-- **HTML5:** Struktur halaman semantik (`<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`) serta atribut ARIA untuk aksesibilitas.
-- **CSS3:** CSS Grid, Flexbox, CSS Custom Properties (`:root`), `clamp()` untuk tipografi/spacing fluid, dan `:focus-visible`.
-- **JavaScript (ES6+):** Manipulasi DOM dan _event listener_ untuk interaksi navigasi mobile tanpa dependensi _library_ eksternal.
+> Replace the link above with your deployed website URL.
 
-## Struktur Proyek
+## Preview
+
+The website includes a modern coffee shop design with a warm color palette, elegant typography, and responsive layouts for desktop, tablet, and mobile devices.
+
+## Features
+
+- **Responsive Navigation:** Sticky navigation bar with an accessible hamburger menu for mobile devices.
+- **Accessible Navigation Interaction:** Supports opening and closing the mobile menu through button clicks, navigation link clicks, outside clicks, and the Escape key.
+- **Hero Section:** Asymmetric two-column CSS Grid layout on larger screens, adapting to a single-column layout on mobile devices.
+- **About Us Section:** Introduces the Kopi Senja brand and its coffee shop concept.
+- **Our Menu Section:** Displays coffee selections with images, descriptions, and prices.
+- **Why Choose Us Section:** Highlights the quality of coffee beans, professional baristas, and cozy atmosphere.
+- **Testimonials Section:** Displays customer testimonial examples.
+- **Contact Form with WhatsApp Integration:** Opens WhatsApp with a pre-filled message containing the visitor's contact information and message.
+- **Dynamic Copyright Year:** Automatically updates the copyright year using JavaScript.
+- **Image Optimization:** Uses WebP images, responsive image dimensions, and lazy loading for below-the-fold images.
+- **SEO Optimization:** Includes basic SEO metadata and Open Graph metadata.
+
+## Technologies Used
+
+- **HTML5:** Semantic page structure and accessibility attributes.
+- **CSS3:** CSS Grid, Flexbox, CSS Variables, `clamp()`, responsive media queries, and `:focus-visible`.
+- **JavaScript (ES6+):** DOM manipulation, event listeners, mobile navigation, WhatsApp contact form integration, and dynamic copyright year.
+- **WebP:** Optimized image format to reduce image file sizes and improve loading performance.
+- **Google Fonts:** Poppins typography.
+
+## Project Structure
 
 ```text
 kopi-senja/
-├── index.html          # Halaman utama website
-├── README.md           # Dokumentasi proyek
+├── index.html
+├── README.md
 ├── css/
-│   └── style.css       # Styling utama, CSS Variables, & aturan responsif
+│   └── style.css
 ├── js/
-│   └── script.js       # Logika toggle & aksesibilitas menu hamburger
+│   └── script.js
 └── images/
-    ├── favicon.png     # Ikon tab browser
-    └── hero-coffee.jpg # Foto utama pada Hero Section
-    └── about-coffee.jpg # Foto utama pada About Us Section
-    └── cappuccino.jfif # Foto menu pada Our Menu Section
-    └── caramel-macchiato.jfif # Foto menu pada Our Menu Section
-    └── espresso.jfif # Foto menu pada Our Menu Section
-    └── latte.jfif # Foto menu pada Our Menu Section
+    ├── favicon.webp
+    ├── hero-coffee2.webp
+    ├── about-coffee2.webp
+    ├── espresso2.webp
+    ├── latte2.webp
+    ├── cappuccino2.webp
+    └── caramel-macchiato2.webp
 ```
 
-## Cara Menjalankan Proyek
+## Performance & Testing
 
-Karena proyek ini menggunakan HTML, CSS, dan JavaScript statis, kamu tidak memerlukan proses instalasi atau _build tools_ khusus:
+Tested using Google Lighthouse in Chrome DevTools (Mobile):
 
-1. **Unduh atau Clone Repositori**
-   ```bash
-   git clone <url-repositori-kamu>
-   cd kopi-senja
-   ```
-2. **Buka di Browser**
-   - **Cara Langsung:** Klik dua kali file `index.html` untuk membukanya langsung di browser pilihanmu (Chrome, Firefox, Edge, atau Safari).
-   - **Menggunakan VS Code Live Server (Disarankan):** Buka folder proyek di Visual Studio Code, klik kanan pada `index.html`, lalu pilih **Open with Live Server** agar perubahan kode otomatis dimuat ulang.
+| Category       | Score |
+| -------------- | ----: |
+| Performance    |    95 |
+| Accessibility  |    96 |
+| Best Practices |   100 |
+| SEO            |   100 |
+
+Additional optimizations include:
+
+- WebP image conversion and compression.
+- Reduced image dimensions based on displayed image sizes.
+- Lazy loading for images below the fold.
+- High fetch priority for the hero image.
+- Responsive layouts for different screen sizes.
+
+_Lighthouse scores may vary depending on the browser, device, network conditions, and testing environment._
+
+## Getting Started
+
+This project uses static HTML, CSS, and JavaScript. No package installation or build tools are required.
+
+### 1. Clone the Repository
+
+```bash
+git clone <your-repository-url>
+cd kopi-senja
+```
+
+### 2. Open the Project
+
+You can open `index.html` directly in your browser.
+
+Alternatively, use the Live Server extension in Visual Studio Code for automatic browser reloading while developing.
+
+## Contact Form
+
+The contact form uses WhatsApp integration to prepare a message from the visitor.
+
+When the visitor submits the form, WhatsApp opens with a pre-filled message. The visitor must still press the Send button in WhatsApp to send it.
+
+## Future Improvements
+
+- Add a backend to store contact form submissions.
+- Replace sample testimonials with verified customer reviews.
+- Add a real business address and updated contact information.
+- Connect social media links to the official business profiles.
+- Improve image delivery further using responsive image sources where appropriate.
+
+## License
+
+This project was created as a front-end development portfolio project.
+
+---
+
+**Developed with HTML, CSS, and JavaScript.**
